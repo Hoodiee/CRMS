@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "IP4L3Wo0pKyh+aZ6JciL3Nc75dGybHuKtYJhlrCLUvY=",
+  "Source": "CRMS.Api",
+  "BasePath": "_content/CRMS.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
